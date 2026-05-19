@@ -1,0 +1,11 @@
+venv/
+airflow_venv/
+logs/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+target/
+dbt_packages/
+airflow/logs/
+snowflake/logs/
